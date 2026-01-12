@@ -1,5 +1,5 @@
-import Button from '../button/button.js';
-import Details from '../details/details.js';
+import Button from '../../commons/button/Button.js';
+import Details from '../../commons/details/Details.js';
 
 export default class WrapNative extends HTMLElement {
 	/*
